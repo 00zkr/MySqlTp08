@@ -1,0 +1,25 @@
+MariaDB [(none)]> source C:/Users/User/Desktop/lab8/lab8_indexes.sql;
+Database changed
+Query OK, 0 rows affected (0.017 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
++------+-------------+-------+-------+---------------+-------------+---------+-----------------+------+-------------+
+| id   | select_type | table | type  | possible_keys | key         | key_len | ref             | rows | Extra       |
++------+-------------+-------+-------+---------------+-------------+---------+-----------------+------+-------------+
+|    1 | SIMPLE      | e     | index | PRIMARY       | PRIMARY     | 4       | NULL            | 1    |             |
+|    1 | SIMPLE      | i     | ref   | etudiant_id   | etudiant_id | 4       | universite.e.id | 1    | Using index |
++------+-------------+-------+-------+---------------+-------------+---------+-----------------+------+-------------+
+2 rows in set (0.003 sec)
+
+Query OK, 0 rows affected (0.010 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
++------+-------------+-------+-------+---------------+-------------+---------+-----------------+------+-------------+
+| id   | select_type | table | type  | possible_keys | key         | key_len | ref             | rows | Extra       |
++------+-------------+-------+-------+---------------+-------------+---------+-----------------+------+-------------+
+|    1 | SIMPLE      | e     | index | PRIMARY       | PRIMARY     | 4       | NULL            | 1    |             |
+|    1 | SIMPLE      | i     | ref   | etudiant_id   | etudiant_id | 4       | universite.e.id | 1    | Using index |
++------+-------------+-------+-------+---------------+-------------+---------+-----------------+------+-------------+
+2 rows in set (0.001 sec)
+
+MariaDB [universite]> exit
